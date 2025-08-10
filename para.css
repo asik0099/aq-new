@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  
+}
+
+body {
+    background: #f9f9f9;
+    min-height: 100vh;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    height:200px;
+    width:200px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #d18b1b;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    font-weight: 600;
+}
+
+.navigation a:hover {
+    background: rgb(136, 106, 39);
+    color: #f9f9f9;
+}
+
+.parallax {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('./warzone-background-fgbyf0m4ivb16vhh.jpg') no-repeat center center/cover;
+    overflow: hidden;
+}
+
+/* Heading text */
+#text {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: absolute;
+    font-size: 5em;
+    color: #fff;
+    top: 20%;
+    z-index: 10;
+}
+
+/* REMOVE this rule: it breaks custom sizing */
+.parallax img {
+    pointer-events: none;
+}
+
+/* Left image */
+#hill1 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 25%;
+    height: auto;
+}
+
+/* Center image */
+#hill2 {
+    position: absolute;
+    bottom: 0;
+    left: 35%; /* roughly center, adjust if needed */
+    width: 35%;
+    height: auto;
+}
+
+/* Right image */
+#hill3 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 25%;
+    height: auto;
+   
+}
+.sec {
+    background-size: 100%;
+    background-image: url(./f1926edd-4ce6-4a43-a137-57cbab8edb76.mp4.gif);
+    position: relative;
+ 
+    padding: 100px;
+}
+
+.sec h2 {
+    font-size: 3em;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.sec p {
+   
+    font-size:1em;
+   color:#ffff;
+   font-weight: 300; 
+    
+}
+.gaming-footer {
+  background: url('./Red\ and\ Neon\ Illustrated\ EA\ Sport\ Gaming\ Desktop\ Wallpaper.png') no-repeat center center/cover;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.gaming-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+  z-index: 0;
+}
+
+.footer-content {
+  position: relative;
+  z-index: 1;
+}
+
+.footer-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px #ff0000;
+}
+
+.footer-content p {
+  margin: 10px 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer-links {
+  margin-top: 20px;
+}
+
+.footer-links a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ff3c3c;
+}
